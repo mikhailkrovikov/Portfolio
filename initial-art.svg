@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" preserveAspectRatio="none">
+  <defs>
+    <path id="star" d="M0-6 2-2 6 0 2 2 0 6-2 2-6 0-2-2Z"/>
+    <g id="border" fill="none" stroke="#ad8045">
+      <path d="M3 3h94v94H3Z M7 7h86v86H7Z"/>
+      <path d="M11 24Q7 7 24 11M76 89q17 4 13-13"/>
+    </g>
+  </defs>
+  <view id="scribe" viewBox="0 0 100 100"/>
+  <view id="tailor" viewBox="100 0 100 100"/>
+  <view id="mill" viewBox="200 0 100 100"/>
+  <g stroke="#593729" stroke-width="1.8" stroke-linejoin="round">
+    <g>
+      <path fill="#d2bd8c" d="M12 85V42a38 38 0 0 1 76 0v43Z"/>
+      <path fill="#738398" d="M57 56V33q11-24 22 0v23Z"/>
+      <path fill="#79835c" d="m60 53 5-10 5 5 9-9v17Z"/>
+      <path fill="#a34c3b" d="M25 79q-4-21 7-31l14 2 11 20-9 13Z"/>
+      <path fill="#e1bc8a" d="M32 36q13-7 17 4l-3 11-11 1Z"/>
+      <path fill="#526788" d="M27 40q1-15 17-11l7 8Z"/>
+      <path fill="#b68e4f" d="m47 70 11-18 25 6-7 14-1 14h-5V73Z"/>
+      <path fill="#f3e5b7" d="m52 61 6-10 19 5-6 9Z"/>
+      <path fill="none" d="m40 57 9 8 9-8m-3 2 5-12"/>
+      <use href="#border"/>
+    </g>
+    <g transform="translate(100)">
+      <path fill="#bead7e" d="M13 85V32l14-17h47l13 17v53Z"/>
+      <path fill="#667a74" d="M30 33q23 3 39 0l-4 38-15-8-16 8Z"/>
+      <path fill="#a24b39" d="m42 45-9 5-7-11-8 9 14 18 10-7-5 19q13 6 26 0l-5-19 10 7 14-18-8-9-7 11-9-5-3 8h-10Z"/>
+      <path fill="none" stroke="#d7ae5b" d="M50 54v25m-11-7q13 5 22 0"/>
+      <path fill="none" d="M20 33q12-9 30-7t31 7"/>
+      <use href="#border"/>
+    </g>
+    <g transform="translate(200)">
+      <path fill="#b9bd8f" d="M10 73q28-17 80-1v15H10Z"/>
+      <path fill="#997042" d="M20 68V42l33-24 23 25v29Z"/>
+      <path fill="#ac4939" d="m16 44 36-32 31 32-7 5-24-25-30 26Z"/>
+      <circle cx="64" cy="63" r="20" fill="#c99d54"/>
+      <circle cx="64" cy="63" r="16" fill="none"/>
+      <path fill="none" d="M64 44v38M45 63h38M51 50l26 26m0-26L51 76"/>
+      <circle cx="64" cy="63" r="4" fill="#a24b39"/>
+      <use href="#border"/>
+    </g>
+  </g>
+  <view id="rose" viewBox="0 100 100 100"/>
+  <view id="vine" viewBox="100 100 100 100"/>
+  <view id="stars" viewBox="200 100 100 100"/>
+  <view id="flame" viewBox="300 100 100 100"/>
+  <view id="braid" viewBox="400 100 100 100"/>
+  <view id="bird" viewBox="500 100 100 100"/>
+  <view id="berry" viewBox="0 200 100 100"/>
+  <view id="fleur" viewBox="100 200 100 100"/>
+  <view id="shell" viewBox="200 200 100 100"/>
+  <view id="moon" viewBox="300 200 100 100"/>
+  <g fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(0 100)" stroke="#914838">
+      <path d="M8 87Q41 94 65 66q10-11 12-29M44 84q-1-15-20-15 3 15 20 15"/>
+      <path fill="#af6049" d="M77 36q-32-14-12-19 5-14 13 0 17-8 15 6 7 9-16 13Z"/>
+    </g>
+    <g transform="translate(100 100)" stroke="#596b48">
+      <path d="M5 88Q77 90 83 20q4-19-11-14M36 81Q20 59 12 70q-9 14 24 11M62 64q32 4 30-14-15-5-30 14"/>
+    </g>
+    <g transform="translate(200 100)" fill="#a77c32" stroke="#a77c32">
+      <use href="#star" x="83" y="21"/><use href="#star" x="76" y="52"/><use href="#star" x="56" y="82"/><use href="#star" x="18" y="87"/>
+    </g>
+    <g transform="translate(300 100)" stroke="#a04d39">
+      <path d="M12 89Q88 83 88 16q-15 13-13 33-10-4-8-20-15 17-9 34-15-2-13-15-10 11-7 26Z"/>
+    </g>
+    <g transform="translate(400 100)" stroke="#8c6941">
+      <path d="M6 80q15 16 30 0t30 0 28 0M6 88q15-16 30 0t30 0 28 0" />
+    </g>
+    <g transform="translate(500 100)" stroke="#506782">
+      <path d="M89 45q-24 2-28-15-7-11-17 1l-9 2 9 6q4 21-26 31l-11 16q40-23 74-11-13-9-21-26Z"/>
+    </g>
+    <g transform="translate(0 200)" stroke="#7b6543">
+      <path d="M9 85q63 0 73-64M55 73q-26-17-33-2 8 11 33 2"/>
+      <circle cx="79" cy="32" r="6" fill="#a14938"/><circle cx="67" cy="48" r="5" fill="#bf8849"/>
+    </g>
+    <g transform="translate(100 200)" stroke="#83703d">
+      <path d="M76 15q18 17 0 33-18-16 0-33ZM76 48Q48 21 51 46q7 13 25 8 23 1 24-19-11-8-24 13ZM76 55q-7 27-44 32"/>
+    </g>
+    <g transform="translate(200 200)" stroke="#7e5365">
+      <path d="M13 86q74 10 73-29-1-19-20-16-16 3-10 17 4 8 11 3M52 67l24 17m-34-12 11 18m10-26 27 9"/>
+    </g>
+    <g transform="translate(300 200)" stroke="#9e792d">
+      <path fill="#d6b66e" d="M87 13q-27 4-24 26 3 18 26 15-35 15-40-11-3-19 38-30Z"/>
+      <use href="#star" x="78" y="33"/><use href="#star" x="35" y="80"/>
+    </g>
+  </g>
+</svg>

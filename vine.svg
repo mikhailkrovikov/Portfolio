@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 216" preserveAspectRatio="none" fill="none" stroke="#573820" stroke-width="1.25" stroke-linejoin="round">
+<defs>
+ <g id="vine">
+  <path d="M24 0C24 26 2 24 11 50S24 91 24 108" stroke-width="4"/>
+  <path d="M24 0C24 26 2 24 11 50S24 91 24 108" stroke="#c5964e" stroke-width="2"/>
+  <path d="M23 18Q44 19 39 36Q35 45 30 39Q27 33 33 33" stroke-width="1.6"/>
+  <path fill="#506347" d="M24 17Q26 6 44 6Q38 10 39 16Q32 21 24 17M13 57Q18 43 2 30Q4 40 1 43Q1 55 13 57"/>
+  <path stroke="#d3ba7b" d="M26 16L38 10M12 55L5 40"/>
+  <path fill="#435574" d="M23 96Q22 73 39 65Q37 75 44 78Q32 78 23 96"/>
+  <path fill="#a4392d" d="M24 64C6 56 18 46 24 53C30 46 42 56 24 64Z"/>
+  <circle cx="24" cy="58" r="3" fill="#e1b458"/>
+  <circle cx="12" cy="81" r="3" fill="#c69d41"/>
+ </g>
+</defs>
+<use href="#vine"/><use href="#vine" transform="translate(48 108) scale(-1 1)"/>
+</svg>

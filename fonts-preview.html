@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Сравнение шрифтов портфолио</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600&amp;family=Inter:wght@400;600&amp;family=Manrope:wght@400;600&amp;family=Source+Sans+3:wght@400;600&amp;display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&amp;family=Cormorant+SC:wght@600&amp;family=Old+Standard+TT:wght@400;700&amp;family=PT+Serif&amp;family=Ponomar&amp;family=Ruslan+Display&amp;family=Spectral&amp;display=swap">
+  <style>
+    body { background: url("parchment.svg"), var(--paper); }
+    .choices { display: flex; flex-wrap: wrap; gap: .75rem 1.25rem; }
+    label { display: grid; gap: .25rem; flex: 1 1 14rem; }
+    select { font: inherit; max-width: 100%; padding: .3em; background: var(--paper); color: var(--ink); }
+    .sample { padding: .85rem 0; border-top: 1px solid #b49458; }
+    .sample :is(h2,h3) { font-family: var(--head, Kurale), Georgia, serif; font-weight: var(--weight, 400); margin: .35em 0; }
+    .sample p { font-family: var(--body, Georgia), Georgia, serif; font-size: 19px; line-height: 1.48; }
+    #status { min-height: 1.7em; color: var(--rubric); }
+  </style>
+</head>
+<body>
+  <h1>Сравнение шрифтов</h1>
+  <div class="choices">
+    <label>Заголовки
+      <select id="heading">
+        <option>Kurale</option>
+        <option data-weight="600">Cormorant Garamond</option>
+        <option data-weight="600">Cormorant SC</option>
+        <option data-weight="700">Old Standard TT</option>
+        <option>Ponomar</option>
+        <option>Ruslan Display</option>
+        <optgroup label="Без засечек">
+          <option data-weight="600">Inter</option>
+          <option data-weight="600">Manrope</option>
+          <option data-weight="600">Source Sans 3</option>
+          <option data-weight="600">IBM Plex Sans</option>
+        </optgroup>
+      </select>
+    </label>
+    <label>Основной текст
+      <select id="body-font">
+        <option>Georgia</option>
+        <option>PT Serif</option>
+        <option>Spectral</option>
+        <option>Old Standard TT</option>
+        <optgroup label="Без засечек">
+          <option>Inter</option>
+          <option>Manrope</option>
+          <option>Source Sans 3</option>
+          <option>IBM Plex Sans</option>
+        </optgroup>
+      </select>
+    </label>
+  </div>
+  <p id="status" role="status"></p>
+  <section class="sample">
+    <h2>Михаил Кровиков</h2>
+    <h3>Historical.Reconstruction — каталог исторических источников</h3>
+    <p>Историческая реконструкция – мое основное хобби. Источником может быть книга, ссылка на музейный экспонат, часть литературного источника и т.д.</p>
+  </section>
+  <section class="sample" lang="en">
+    <h2>Mikhail Krovikov</h2>
+    <h3>Historical.Reconstruction — A Catalog of Historical Sources</h3>
+    <p>Historical reenactment is my main hobby. A source might be a book, a link to a museum exhibit or a passage from a literary work.</p>
+  </section>
+  <script>
+    const heading = document.querySelector('#heading');
+    const bodyFont = document.querySelector('#body-font');
+    const status = document.querySelector('#status');
+    let revision = 0;
+    async function update() {
+      const current = ++revision;
+      const title = heading.value;
+      const body = bodyFont.value;
+      const weight = heading.selectedOptions[0].dataset.weight || '400';
+      document.body.style.setProperty('--head', '"' + title + '"');
+      document.body.style.setProperty('--weight', weight);
+      document.body.style.setProperty('--body', '"' + body + '"');
+      status.textContent = '';
+      const checks = [[title, weight], [body, '400']].filter(([name]) => name !== 'Georgia');
+      const results = await Promise.allSettled(checks.map(async ([name, w]) => {
+        for (const sample of ['Михаил', 'Mikhail']) {
+          if (!(await document.fonts.load(w + ' 22px "' + name + '"', sample)).length) {
+            throw new Error(name);
+          }
+        }
+      }));
+      if (current === revision && results.some(result => result.status === 'rejected')) {
+        status.textContent = 'Часть шрифтов недоступна. Браузер показывает Georgia.';
+      }
+    }
+    heading.addEventListener('change', update);
+    bodyFont.addEventListener('change', update);
+    window.addEventListener('load', update);
+  </script>
+</body>
+</html>

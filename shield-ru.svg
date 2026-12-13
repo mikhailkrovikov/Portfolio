@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 46 50">
+  <defs>
+    <path id="shield" d="M3 4Q23 1 43 4v14c0 12-6 22-20 29C9 40 3 30 3 18Z"/>
+    <clipPath id="edge"><use href="#shield"/></clipPath>
+      <filter id="wear" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".67" numOctaves="3" seed="17"/>
+      <feColorMatrix values="0 0 0 0 .76  0 0 0 0 .61  0 0 0 0 .38  0 0 0 1.8 -.54"/>
+    </filter>
+  </defs>
+  <g clip-path="url(#edge)">
+    <path fill="#eee0bf" d="M0 0h46v50H0z"/>
+    <path fill="#425d88" d="M0 17h46v33H0z"/>
+    <path fill="#a44436" d="M0 32h46v18H0z"/>
+    <rect width="46" height="50" filter="url(#wear)" opacity=".55"/>
+    <path d="M7 12l5-3m18 2 7-2M6 22l3 5m22 11 4-5M18 37l4 4" fill="none" stroke="#f0deb0" stroke-opacity=".55" stroke-width=".7"/>
+  </g>
+  <use href="#shield" fill="none" stroke="#573824" stroke-width="2"/>
+  <path d="M6 7q16-2 32 0" fill="none" stroke="#d4ae68" stroke-opacity=".8"/>
+</svg>

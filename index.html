@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mikhail Krovikov — Backend Development with C# and .NET</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="contacts.js" defer></script>
+  <link rel="stylesheet" href="book.css">
+  <script src="book.js" defer></script>
+</head>
+<body>
+  <header id="top">
+    <nav aria-label="Language">
+      <a href="index.html" lang="en" hreflang="en" aria-current="page">English</a> ·
+      <a href="ru.html" lang="ru" hreflang="ru">Русский</a>
+    </nav>
+    <nav aria-label="Main navigation">
+      <a href="#about">About Me</a>
+      <a href="#work">My Work</a>
+      <a href="#contacts">Contact</a>
+    </nav>
+    <h1>Mikhail Krovikov</h1>
+    <p><strong>Backend Development with C# and .NET</strong></p>
+    <p>I’m a .NET developer specializing in backend projects. I work on web APIs and desktop applications built with WPF and Avalonia, and I have extensive experience with industrial process control systems.</p>
+    <p>Tech stack: C# · ASP.NET Core · REST · Web API · EF Core · SQL · React · Git · WPF · Avalonia</p>
+    <button id="resume" disabled>Download résumé</button>
+  </header>
+  <main>
+    <section id="about">
+      <h2>About Me</h2>
+      <p>I began my career as a software engineer in industrial automation in 2023. I was responsible for analyzing equipment under development or undergoing modernization, along with its control systems. I developed and updated control algorithms, wrote software, put it into operation and provided ongoing support.</p>
+      <p>Over time, I began writing software for commercial and scientific projects at a research institute. I deepened my knowledge of .NET, mastering WPF, Avalonia and modern software design and architectural patterns.</p>
+      <p>I introduced more modern technologies and practices into projects at work. These included an in-house digital twin, database access with EF Core and domain-driven design (DDD). I also wrote extensible, testable, flexible code that could be reused in libraries to make it easier and faster for the team to work together.</p>
+      <p>Today I develop web APIs. I’m building a service of my own for my hobby, historical reenactment.</p>
+      <a href="">Link to the catalog</a>
+      <p>Over time, I plan to move into full-stack development so I can manage projects independently from start to finish, understand the details and challenges of every aspect of development and speak the same language as specialists across disciplines.</p>
+      <p><strong>Education</strong> — National Research University of Electronic Technology (MIET), bachelor’s degree in Robotic Devices and Systems (2024), master’s degree in Process Equipment for Microelectronics (2026).</p>
+    </section>
+
+    <section id="work">
+      <h2>My Work</h2>
+
+      <article id="catalog">
+        <h3>Historical.Reconstruction — A Catalog of Historical Sources</h3>
+        <p>This project was my first major experience building a web API and working with React. It drew on everything I knew about C#, database design and user interface development.</p>
+        <p>Historical reenactment is my main hobby. Much of the work involves finding sources for the clothing or aspects of everyday life we want to recreate. A source might be a book, a link to a museum exhibit or a passage from a literary work. Finding exactly what you need often takes a long time, so I decided to build a service with a catalog that fellow reenactors could contribute to. The service supports searching, filtering, sorting and images to make it easy to find or add historical sources.</p>
+        <p>I’m currently adding the first entries to the catalog in preparation for release. I’d like the service to have a well-curated collection of high-quality material by the time it launches.</p>
+        <a href="https://github.com/mikhailkrovikov/Historical.Reconstruction">Historical.Reconstruction source code on GitHub</a>
+      </article>
+
+      <article>
+        <h3>Oratoria36 — Modernizing the Control System for a Magnetron Sputtering System</h3>
+        <p>I worked on the control system for a magnetron sputtering cluster tool. The project gave me substantial experience in analyzing, updating and developing industrial equipment systems. I wanted to go beyond learning to write code that “just works.” I tried to put everything I learned into practice, frequently refactoring the code and refining the architecture.</p>
+        <p>This was the first project where I applied DDD. Having tried the approach myself, I then brought it to my team’s commercial development work.</p>
+        <p>I can’t publish the main implementation, but I can share its core without the later changes.</p>
+        <a href="https://github.com/mikhailkrovikov/Oratoria36">Oratoria36 source code on GitHub</a>
+      </article>
+      <h3>.NET Learning Projects</h3>
+      <ul>
+        <li><a href="https://ulearn.me">Ulearn</a> — the fundamentals of programming and software design in C#.</li>
+        <li><a href="https://thecsharpacademy.com">TheCSharpAcademy</a> — backend and full-stack development with .NET.</li>
+      </ul>
+
+    </section>
+    <section id="contacts">
+      <h2>Contact</h2>
+      <address>
+        <ul id="links">
+          <li><a href="https://github.com/mikhailkrovikov">Mikhail Krovikov on GitHub</a></li>
+        </ul>
+      </address>
+    </section>
+  </main>
+  <footer>
+    <p>© 2026 Mikhail Krovikov · <a href="#top">Back to top</a></p>
+  </footer>
+</body>
+</html>

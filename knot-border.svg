@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 252 54" preserveAspectRatio="none">
+  <defs><g id="band"><path fill="#42342d" stroke="#9e7447" stroke-width="2" d="M0 5h252v44H0z"/><path d="M0 10h252M0 44h252" stroke="#ddba78"/><path id="weave" d="M0 27q21-29 42 0t42 0 42 0 42 0 42 0 42 0" fill="none"/><use href="#weave" stroke="#1b2527" stroke-width="8"/><use href="#weave" stroke="#bfac72" stroke-width="4"/><g transform="translate(0 54) scale(1 -1)"><use href="#weave" stroke="#26302b" stroke-width="7"/><use href="#weave" stroke="#849e8e" stroke-width="3"/></g><g fill="#a44d37" stroke="#d7a367" stroke-width="1.25"><path id="lozenge" d="M16 27q5-12 11 0-5 12-11 0Z"/><use href="#lozenge" x="42"/><use href="#lozenge" x="84"/><use href="#lozenge" x="126"/><use href="#lozenge" x="168"/><use href="#lozenge" x="210"/></g></g></defs>
+  <view id="vertical" viewBox="0 64 54 252"/>
+  <use href="#band"/>
+  <use href="#band" transform="translate(54 64) rotate(90)"/>
+</svg>

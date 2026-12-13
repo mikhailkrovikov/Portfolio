@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 230" fill="none" stroke="#502f22" stroke-linejoin="round" stroke-width="1.35">
+<defs>
+ <path id="petal" fill="#a43a30" d="M0 0Q-16-9-9-17Q-5-21 0-19Q6-23 10-16Q14-8 0 0Z"/>
+ <g id="rose">
+  <use href="#petal"/><use href="#petal" transform="rotate(72)"/><use href="#petal" transform="rotate(144)"/><use href="#petal" transform="rotate(216)"/><use href="#petal" transform="rotate(288)"/>
+  <circle r="10" fill="#d58a61"/><path fill="#943224" d="M-9 0Q-7-8 0-6Q8-10 8 0Q11 6 3 6Q-6 10-9 0"/><circle r="4" fill="#e1b550"/>
+ </g>
+ <g id="leaf" fill="#586945">
+  <path d="M0 0C11-20 23-5 38-20Q36-9 25-6L31-5Q25 2 15-1Q6-3 0 0Z"/>
+  <path d="M1 0Q9-6 18-6T34-15" stroke="#cdb16c"/>
+ </g>
+ <g id="arm">
+  <path fill="#384965" d="M20 20H166L128 27Q65 26 35 81Z"/>
+  <path fill="#c6a253" d="M15 13H200L179 18H20L16 22Z"/>
+  <path fill="#892d25" d="M39 31H85Q61 38 44 59Z"/>
+  <path stroke="#b48b39" stroke-width="3" d="M29 79Q69 21 117 29T158 13T121 18T188 24Q204 12 222 18"/>
+  <path d="M37 73C64 5 152 64 154 22S101 28 151 28Q178 30 193 18"/>
+  <use href="#leaf" transform="translate(52 53) rotate(8)"/>
+  <use href="#leaf" transform="translate(88 36) rotate(50) scale(.8)"/>
+  <use href="#leaf" transform="translate(151 25) rotate(42) scale(.65)"/>
+  <use href="#rose" transform="translate(106 22) scale(.62)"/>
+  <path fill="#cda652" d="M189 17Q203 3 212 17Q206 11 201 17Q205 24 212 17L225 18Q207 32 189 17"/>
+  <circle cx="69" cy="27" r="3" fill="#e6c576"/>
+ </g>
+</defs>
+<use href="#arm"/><use href="#arm" transform="matrix(0 1 1 0 0 0)"/>
+<path fill="#d7ae5b" d="M28 0L42 15L56 28L28 56L0 28Z"/>
+<use href="#rose" transform="translate(28 28) rotate(-16) scale(1.05)"/>
+</svg>

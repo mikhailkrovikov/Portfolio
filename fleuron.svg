@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 40" fill="#82352e">
+  <g id="vine">
+    <path d="M4 20h93c22 0 23 14 43 14M93 20c22 0 17-15 9-10-4 3 2 7 3 3" fill="none" stroke="#82352e"/>
+    <path d="M0 20l5-3 5 3-5 3zM140 34c-19-3-30-13-24-20 5-6 14 3 9 9-1-6-4-5-3-2 1 4 9 10 18 13M119 28q-8 9-17 1 8-5 17-1"/>
+  </g>
+  <use href="#vine" transform="translate(280 0) scale(-1 1)"/>
+  <path d="M140 1c-12 15-2 18 0 32 2-14 12-17 0-32M140 31l4 4-4 4-4-4z"/>
+</svg>
